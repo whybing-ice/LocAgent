@@ -10,6 +10,11 @@ dist/
 .env
 .env.*
 !.env.example
-/data/
+/data/*
+!/data/danis/
+/data/danis/*
+!/data/danis/*_all_sensors.mbd
+!/data/danis/tetam.dev
+!/data/danis/README.md
 /*_BLE*.csv
 /results/
